@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "copy-cat",
+  "version": "0.1.0",
+  "description": "Find what already works in your market, learn why, and build your own version. Their structure, your words."
+}

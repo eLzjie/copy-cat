@@ -1,0 +1,12 @@
+{
+  "name": "copy-cat",
+  "interface": { "displayName": "Copy Cat" },
+  "plugins": [
+    {
+      "name": "copy-cat",
+      "source": { "source": "local", "path": "./plugins/copy-cat" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Marketing"
+    }
+  ]
+}

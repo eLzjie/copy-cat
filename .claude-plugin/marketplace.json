@@ -1,0 +1,13 @@
+{
+  "name": "copy-cat",
+  "description": "Copy Cat: find what works, learn why, build your own.",
+  "owner": { "name": "Eli Celino", "url": "https://www.elicelino.com" },
+  "plugins": [
+    {
+      "name": "copy-cat",
+      "source": "./plugins/copy-cat",
+      "description": "Find what already works in your market, learn why, and build your own version. Their structure, your words.",
+      "category": "marketing"
+    }
+  ]
+}

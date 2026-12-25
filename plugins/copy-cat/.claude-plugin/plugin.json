@@ -1,0 +1,11 @@
+{
+  "name": "copy-cat",
+  "displayName": "Copy Cat",
+  "version": "0.1.0",
+  "description": "Find what already works in your market, learn why, and build your own version. Their structure, your words.",
+  "author": { "name": "Eli Celino", "url": "https://www.elicelino.com" },
+  "homepage": "https://www.elicelino.com/copycat",
+  "repository": "https://github.com/eLzjie/copy-cat",
+  "license": "MIT",
+  "keywords": ["marketing", "landing-page", "funnel", "competitor-research", "ads", "conversion", "copywriting", "teardown"]
+}
