@@ -6,7 +6,7 @@ A plugin for Claude Code and Codex. It finds what already works in your market, 
 
 It's for any business with something to sell or a form to fill: a dental clinic, an online shop, an app, a course, an agency, a charity.
 
-<a href="https://www.elicelino.com/copycat#watch"><img src="assets/watch.jpg" width="100%" alt="Watch Copy Cat work, a 34 second video"></a>
+<a href="https://www.elicelino.com/copycat#watch"><img src="assets/watch.jpg" width="100%" alt="Watch Copy Cat work, a 36 second video"></a>
 
 ## Install
 
